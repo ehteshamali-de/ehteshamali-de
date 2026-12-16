@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Ehtesham Ali 👋
 
-<!--
-**ehteshamali-de/ehteshamali-de** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Aspiring **Data Engineer** building clean, repeatable data pipelines with **Python**, **SQL**, and relational databases.
 
-Here are some ideas to get you started:
+### Core Stack (Learning & Building)
+- **Languages & Querying:** Python, SQL
+- **Data & Storage:** CSV / JSON ingestion, SQLite / PostgreSQL, data cleaning & validation
+- **Workflow & Tooling:** Git, GitHub
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Featured Data Engineering Projects
+- **[CSV-to-SQL Sales ETL Pipeline](https://github.com/ehteshamali-de/csv-to-sql-etl-pipeline)** — Extracts raw sales CSV data, cleans missing/malformed values, loads into SQL, and runs summary queries.
+
+### Connect
+- GitHub: [ehteshamali-de](https://github.com/ehteshamali-de)
